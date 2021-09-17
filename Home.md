@@ -14,7 +14,7 @@ Lastly, it needs to be open source and free so that there are no commercial draw
 
 ![ARTE Rich Text Editor](https://github.com/Wolsten/ARTE/blob/cef3bf178ca5de5aab4c0c02c20cdc35118d3aee/assets/ARTE-light-theme.png "ARTE Screen shot - light theme")
 
-
+![ARTE Rich Text Editor](https://raw.github.com/Wolsten/ARTE/master/assets/ARTE-light-theme.png "ARTE Screen shot - light theme")
 
 *Disclaimer*
 
