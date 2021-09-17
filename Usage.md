@@ -20,7 +20,7 @@ There is also a placeholder for buttons to demonstrate previewing the cleaned co
 <div id="index-buttons"></div>
 ```
 
-#Javascript
+# Javascript
 
 Next we have the javascript:
 
