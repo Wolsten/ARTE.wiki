@@ -12,8 +12,6 @@ Fourthly, it cannot use the builtin browser support for contenteditable `execCom
 
 Lastly, it needs to be open source and free so that there are no commercial drawbacks or lockins to proprietary code that could be difficult to fix. ARTE is written in ES6 but can be built using Webpack and Babel (or your favourite build tool) potentially opening up usage on a wide range of browsers. For my purposes I have initially targetted Chrome and Safari. The following screenshot shows what the editor looks like using its light theme:
 
-![ARTE Rich Text Editor](https://github.com/Wolsten/ARTE/blob/cef3bf178ca5de5aab4c0c02c20cdc35118d3aee/assets/ARTE-light-theme.png "ARTE Screen shot - light theme")
-
 ![ARTE Rich Text Editor](https://raw.github.com/Wolsten/ARTE/master/assets/ARTE-light-theme.png "ARTE Screen shot - light theme")
 
 *Disclaimer*
