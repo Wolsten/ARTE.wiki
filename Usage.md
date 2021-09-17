@@ -13,7 +13,7 @@ Further down you should see a placeholder div in the body:
 <div id="editor"></div>
 ```
 
-There also buttons to demonstrate previewing the cleaned content, downloading, uploading and clearing.
+There is also a placeholder for buttons to demonstrate previewing the cleaned content, downloading, uploading and clearing:
 
 ```
 <div id="index-buttons"></div>
