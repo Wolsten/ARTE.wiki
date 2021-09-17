@@ -1,3 +1,4 @@
+# HTML 
 To use in development (source) mode, download or clone the repository.
 
 The root `index.html` file has the following lines in order to pull in the bootstrap icons that we use by default and a simple style sheet:
@@ -18,6 +19,8 @@ There is also a placeholder for buttons to demonstrate previewing the cleaned co
 ```
 <div id="index-buttons"></div>
 ```
+
+#Javascript
 
 Next we have the javascript:
 
