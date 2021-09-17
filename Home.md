@@ -14,6 +14,10 @@ Lastly, it needs to be open source and free so that there are no commercial draw
 
 ![ARTE Rich Text Editor](assets/ARTE-light-theme.png "ARTE Screen shot - light theme")
 
+![ARTE Rich Text Editor](assets/ARTE-light-theme.png)
+
+
+
 *Disclaimer*
 
 ARTE has not been tested extensively across an extensive range of browsers and in particular touch interfaces have only been tested briefly on mobile Safari on an iPhone. 
